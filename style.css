@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* COLORS */
+/* :root { */
+ :root {
+  --bg: #4d485a;
+  --primary: #6a4ecf;
+  --dark: #3a2f5a;
+  --soft: #f0ecff;
+}
+
+
+/* NAVBAR */
+.navbar {
+  background: var(--bg);
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: white;
+  font-size: 26px;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color:white;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to bottom, #b3e2d3, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-text h2 {
+  font-size: 48px;
+  color: var(--dark);
+}
+
+.hero-text p {
+  max-width: 500px;
+  margin: 20px auto;
+  color: #555;
+}
+
+.hero button {
+  padding: 14px 35px;
+  background: var(--primary);
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.hero button:hover {
+  transform: scale(1.08);
+}
+
+/* STORY */
+.story {
+  padding: 80px 50px;
+  background: var(--soft);
+  text-align: center;
+}
+
+.story h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+/* FEATURES */
+.features {
+  padding: 80px 50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.feature {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+}
+
+/* PRICING */
+.pricing {
+  padding: 90px 50px;
+  text-align: center;
+}
+
+.price-box {
+  display: inline-block;
+  width: 280px;
+  margin: 20px;
+  padding: 40px;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.highlight {
+  background: var(--primary);
+  color: white;
+}
+
+.price {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.price-box button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: none;
+  background: var(--dark);
+  color: white;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--soft);
+  padding: 30px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h2 {
+    font-size: 36px;
+  }
+}
